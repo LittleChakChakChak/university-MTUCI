@@ -1,0 +1,11 @@
+services:
+  netanomaly:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      NETANOMALY_DB: /state/history.sqlite3
+    volumes:
+      - history:/state
+volumes:
+  history:

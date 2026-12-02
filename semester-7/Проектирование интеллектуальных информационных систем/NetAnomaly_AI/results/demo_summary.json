@@ -1,0 +1,8 @@
+{
+  "total": 250,
+  "valid": 250,
+  "rejected": 0,
+  "anomalies": 48,
+  "normal": 202,
+  "model_source": "Синтетические учебные потоки (не CICIDS2017)"
+}
